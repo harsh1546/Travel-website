@@ -1,0 +1,124 @@
+/* Navbar Styling */
+        #navbar {
+            background-color:#343a40; /* Dark grey colour for a travel theme */
+            color: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky; /* Makes the navbar stay at the top */
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        #navbar h1 {
+            margin: 0;
+            font-size: 1.8em;
+        }
+
+        #navbar nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        #navbar nav a:hover {
+            color: #ffc107; /* Yellow on hover */
+        }
+
+        /* Section Styling */
+        section {
+            padding: 40px 5%;
+            margin: 20px 0;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+        }
+
+        h2, h3 {
+            color: #007bff; /* Use the primary blue for headings */
+            border-bottom: 2px solid #007bff40; /* Subtly underline headings */
+            padding-bottom: 5px;
+        }
+
+        /* Flex container for the two boxes */
+        #top-essentials {
+            display: flex;
+            gap: 20px;
+            padding: 40px 5%;
+            background-color: #e9ecef; /* A light grey background for this section */
+        }
+
+        #box1, #box2 {
+            flex: 1; /* Makes them share space equally */
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        /* List Styling */
+        ol, ul {
+            padding-left: 20px;
+        }
+
+        /* Image Styling */
+        section img {
+            max-width: 100%; /* Ensures images are responsive */
+            height: auto;
+            display: block;
+            margin: 10px 0;
+            border-radius: 5px;
+            border: 3px solid #ccc;
+        }
+
+        #img2 {
+            margin-top: 20px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        table thead tr {
+            background-color: #007bff;
+            color: white;
+        }
+
+        table th, table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        table tbody tr:nth-child(even) {
+            background-color: #f2f2f2; /* Zebra striping */
+        }
+
+        table tbody tr:hover {
+            background-color: #e9ecef;
+            cursor: pointer;
+        }
+
+        /* Contact Section and Footer */
+        #contact p {
+            line-height: 1.6;
+        }
+
+        footer p {
+            background-color: #343a40 !important; /* Darker footer */
+            color: white !important;
+            padding: 15px 10px !important;
+            margin-top: 0;
+        }
+
+        /* Removing the excessive <hr> lines since the section styling provides better separation */
+        hr {
+            display: none;
+        }
